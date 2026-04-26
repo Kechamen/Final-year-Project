@@ -1,0 +1,152 @@
+file_name,file,instruction,label
+data/test/murmur__293_1311680805936_B1.wav,audio0,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",murmur
+data/test/murmur__240_1309201366049_B.wav,audio1,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",murmur
+data/test/extrastole__209_1308162216750_D.wav,audio2,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",extrasystole
+data/test/murmur__200_1308144251434_C.wav,audio3,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",murmur
+data/test/normal__139_1306519274653_A.wav,audio4,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",normal
+data/test/extrastole__224_1308337157445_B.wav,audio5,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",extrasystole
+data/test/normal__129_1306344506305_B1.wav,audio6,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",normal
+data/test/murmur__200_1308144251434_D.wav,audio7,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,murmur
+data/test/normal__143_1306763822290_C.wav,audio8,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",normal
+data/test/normal__147_1306523973811_C.wav,audio9,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",normal
+data/test/murmur__171_1307971016233_D.wav,audio10,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",murmur
+data/test/murmur__193_1308078104592_C1.wav,audio11,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",murmur
+data/test/murmur__171_1307971016233_E.wav,audio13,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",murmur
+data/test/normal__140_1306519735121_A.wav,audio14,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",normal
+data/test/normal__143_1306763822290_B.wav,audio15,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",normal
+data/test/normal__146_1306778707532_B.wav,audio16,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",normal
+data/test/extrastole__216_1308245839516_A.wav,audio17,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",extrasystole
+data/test/extrastole__286_1311170606028_D.wav,audio18,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,extrasystole
+data/test/normal__140_1306519735121_D1.wav,audio19,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",normal
+data/test/murmur__185_1308073325396_B.wav,audio20,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/murmur__185_1308073325396_C.wav,audio21,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",murmur
+data/test/extrastole__235_1308749032454_B.wav,audio22,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",extrasystole
+data/test/murmur__171_1307971016233_D1.wav,audio23,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",murmur
+data/test/normal__147_1306523973811_A.wav,audio24,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",normal
+data/test/normal__140_1306519735121_B.wav,audio25,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",normal
+data/test/normal__146_1306778707532_A.wav,audio26,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",normal
+data/test/extrastole__216_1308245839516_B.wav,audio27,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",extrasystole
+data/test/murmur__254_1309350589009_D.wav,audio28,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,murmur
+data/test/normal__115_1306259437619_C.wav,audio29,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",normal
+data/test/extrastole__253_1309350256198_B.wav,audio30,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",extrasystole
+data/test/normal__134_1306428161797_C2.wav,audio31,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",normal
+data/test/murmur__242_1309197394064_D.wav,audio32,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",murmur
+data/test/normal__127_1306764300147_B.wav,audio33,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",normal
+data/test/normal__129_1306344506305_D1.wav,audio34,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",normal
+data/test/normal__129_1306344506305_D.wav,audio35,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",normal
+data/test/normal__109_1305653646620_C.wav,audio36,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",normal
+data/test/normal__146_1306778707532_D4.wav,audio37,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",normal
+data/test/murmur__116_1306258689913_D.wav,audio38,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,murmur
+data/test/murmur__156_1306936373241_B.wav,audio39,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",murmur
+data/test/extrastole__198_1308141739338_B1.wav,audio40,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",extrasystole
+data/test/normal__127_1306764300147_A.wav,audio41,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",normal
+data/test/extrastole__184_1308073010307_A.wav,audio42,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",extrasystole
+data/test/extrastole__202_1308145175747_C1.wav,audio43,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",extrasystole
+data/test/murmur__164_1307106095995_C.wav,audio44,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",murmur
+data/test/normal__146_1306778707532_D1.wav,audio45,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",normal
+data/test/murmur__240_1309196119795_C.wav,audio46,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/normal__103_1305031931979_D1.wav,audio47,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",normal
+data/test/murmur__116_1306258689913_A.wav,audio48,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,murmur
+data/test/extrastole__194_1308139824187_B.wav,audio49,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",extrasystole
+data/test/normal__107_1305654946865_C1.wav,audio50,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",normal
+data/test/murmur__242_1309197394064_B.wav,audio51,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",murmur
+data/test/murmur__240_1309196119795_B.wav,audio52,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",murmur
+data/test/murmur__164_1307106095995_B.wav,audio53,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",murmur
+data/test/murmur__254_1309350589009_C.wav,audio54,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",murmur
+data/test/murmur__254_1309350589009_A.wav,audio55,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",murmur
+data/test/extrastole__275_1310990852160_B.wav,audio56,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",extrasystole
+data/test/extrastole__202_1308145175747_C2.wav,audio57,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",extrasystole
+data/test/normal__146_1306778707532_D2.wav,audio58,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,normal
+data/test/extrastole__215_1308245664733_B.wav,audio59,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",extrasystole
+data/test/murmur__292_1311185449649_B.wav,audio60,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/normal__103_1305031931979_D2.wav,audio61,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",normal
+data/test/normal__141_1306520154450_B.wav,audio62,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",normal
+data/test/extrastole__213_1308245263936_D.wav,audio63,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",extrasystole
+data/test/murmur__211_1308163238707_C.wav,audio64,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",murmur
+data/test/normal__141_1306520154450_C.wav,audio65,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",normal
+data/test/murmur__116_1306258689913_C.wav,audio66,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/murmur__292_1311185449649_C.wav,audio67,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",murmur
+data/test/normal__103_1305031931979_D3.wav,audio68,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,normal
+data/test/normal__146_1306778707532_D3.wav,audio69,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",normal
+data/test/normal__134_1306428161797_C.wav,audio70,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",normal
+data/test/normal__106_1306776721273_B1.wav,audio71,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",normal
+data/test/murmur__122_1306325762831_D.wav,audio72,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",murmur
+data/test/normal__125_1306332456645_B.wav,audio73,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",normal
+data/test/extrastole__298_1311685888900_C.wav,audio74,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",extrasystole
+data/test/murmur__248_1309201683806_A.wav,audio75,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",murmur
+data/test/murmur__162_1307101835989_A.wav,audio76,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/murmur__112_1306243000964_A.wav,audio77,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",murmur
+data/test/murmur__165_1307109069581_C.wav,audio78,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,murmur
+data/test/normal__113_1306244002866_D.wav,audio79,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",normal
+data/test/normal__145_1307987561278_B.wav,audio80,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",normal
+data/test/murmur__248_1309201683806_C.wav,audio81,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",murmur
+data/test/normal__117_1306262456650_B.wav,audio82,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",normal
+data/test/murmur__197_1308141235553_D.wav,audio83,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",murmur
+data/test/murmur__203_1308162026258_C1.wav,audio84,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",murmur
+data/test/normal__128_1306344005749_D.wav,audio85,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",normal
+data/test/normal__145_1307987561278_C.wav,audio86,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",normal
+data/test/murmur__162_1307101835989_B.wav,audio87,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",murmur
+data/test/murmur__223_1308337062581_D.wav,audio88,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,murmur
+data/test/murmur__112_1306243000964_B.wav,audio89,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",murmur
+data/test/murmur__239_1309195730333_B.wav,audio90,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/normal__103_1305031931979_B.wav,audio91,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",normal
+data/test/murmur__197_1308141235553_A.wav,audio92,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",murmur
+data/test/murmur__196_1308141034858_B.wav,audio93,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",murmur
+data/test/extrastole__229_1308594979317_B.wav,audio94,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",extrasystole
+data/test/murmur__196_1308141034858_C.wav,audio95,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",murmur
+data/test/murmur__122_1306325762831_C.wav,audio96,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/extrastole__237_1308750231222_C.wav,audio97,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",extrasystole
+data/test/normal__106_1306776721273_C2.wav,audio98,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,normal
+data/test/extrastole__190_1308076920011_C.wav,audio99,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",extrasystole
+data/test/murmur__160_1307100683334_A.wav,audio100,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/murmur__239_1309195730333_C.wav,audio101,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",murmur
+data/test/normal__134_1306428161797_D.wav,audio102,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",normal
+data/test/extrastole__237_1308750231222_A.wav,audio103,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",extrasystole
+data/test/murmur__195_1308140095331_C1.wav,audio104,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",murmur
+data/test/murmur__244_1309198148498_B.wav,audio105,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",murmur
+data/test/normal__128_1306344005749_B.wav,audio106,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",normal
+data/test/murmur__197_1308141235553_C.wav,audio107,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",murmur
+data/test/normal__106_1306776721273_C1.wav,audio108,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,normal
+data/test/murmur__160_1307100683334_B.wav,audio109,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",murmur
+data/test/murmur__112_1306243000964_D.wav,audio110,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/extrastole__249_1309202052376_C.wav,audio111,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",extrasystole
+data/test/extrastole__215_1308245664733_B1.wav,audio112,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",extrasystole
+data/test/normal__137_1306764999211_D.wav,audio113,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",normal
+data/test/extrastole__198_1308141739338_B.wav,audio114,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",extrasystole
+data/test/normal__106_1306776721273_D2.wav,audio115,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",normal
+data/test/murmur__161_1307101199321_A.wav,audio116,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/murmur__204_1308159229275_B.wav,audio117,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",murmur
+data/test/extrastole__220_1308250132896_B.wav,audio118,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,extrasystole
+data/test/murmur__281_1311165683454_A.wav,audio119,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",murmur
+data/test/murmur__287_1311170903290_C.wav,audio120,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/normal__127_1306764300147_C1.wav,audio121,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",normal
+data/test/normal__133_1306759619127_D.wav,audio122,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",normal
+data/test/murmur__195_1308140095331_C.wav,audio123,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",murmur
+data/test/normal__126_1306777102824_D.wav,audio124,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",normal
+data/test/extrastole__265_1309367698923_C.wav,audio125,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",extrasystole
+data/test/normal__106_1306776721273_D1.wav,audio126,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",normal
+data/test/murmur__281_1311165683454_B.wav,audio127,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",murmur
+data/test/murmur__195_1308140095331_A.wav,audio128,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,murmur
+data/test/murmur__193_1308078104592_C.wav,audio129,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",murmur
+data/test/murmur__193_1308078104592_B.wav,audio130,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/murmur__203_1308162026258_D.wav,audio131,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",murmur
+data/test/murmur__165_1307109069581_C2.wav,audio132,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",murmur
+data/test/normal__126_1306777102824_C.wav,audio133,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",normal
+data/test/extrastole__261_1309353556003_C.wav,audio134,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",extrasystole
+data/test/normal__133_1306759619127_B.wav,audio135,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",normal
+data/test/murmur__254_1309350589009_A1.wav,audio136,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/normal__126_1306777102824_B.wav,audio137,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",normal
+data/test/normal__137_1306764999211_C.wav,audio138,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,normal
+data/test/extrastole__274_1311075637574_A.wav,audio139,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",extrasystole
+data/test/murmur__245_1309200438094_B.wav,audio140,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",murmur
+data/test/extrastole__207_1308159792607_B.wav,audio141,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",extrasystole
+data/test/murmur__276_1311162716489_C.wav,audio142,"Analyze the heartbeat sound in the audio and identify whether it is normal, has a murmur, or an extrasystole.",murmur
+data/test/murmur__281_1311165683454_D.wav,audio143,"Listen to the audio and determine if the heartbeat is normal or exhibits anomalies such as murmur or extrasystole. Indicate your answer as normal, murmur, or extrasystole.",murmur
+data/test/extrastole__210_1308162935880_C.wav,audio144,"Evaluate the heartbeat sound in the audio clip to ascertain if it is normal, murmur, or extrasystole.",extrasystole
+data/test/normal__133_1306759619127_A.wav,audio145,"Listen to the heartbeat in the audio and decide whether it sounds normal, has a murmur, or an extrasystole. Record your answer as normal, murmur, or extrasystole.",normal
+data/test/extrastole__191_1308077299430_A.wav,audio146,"Examine the heartbeat audio and determine if it is normal, has a murmur, or an extrasystole.",extrasystole
+data/test/murmur__203_1308162026258_B.wav,audio147,"Listen to the audio recording of the heartbeat and classify it as normal, murmur, or extrasystole.",murmur
+data/test/extrastole__294_1311681084248_C.wav,audio148,Analyze the heartbeat sound in the provided audio to determine if it is normal or has anomalies such as murmur or extrasystole.,extrasystole
+data/test/murmur__288_1311164615284_D.wav,audio149,"Listen to the heartbeat in the audio file and decide if it is normal, or if it has a murmur or an extrasystole.",murmur
+data/test/normal__128_1306344005749_D1.wav,audio150,"Evaluate the heartbeat sound in the audio to identify if it is normal, has a murmur, or an extrasystole.",normal
+data/test/extrastole__207_1308159792607_B1.wav,audio151,"Listen to the heartbeat sound in the audio, determine if the heartbeat sounds normal or has the following anomalies: murmur, extrasystole. The answer could be normal, murmur, or extrasystole.",extrasystole
